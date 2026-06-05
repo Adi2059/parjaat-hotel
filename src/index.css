@@ -1,0 +1,62 @@
+/* ==========================================================================
+   1. FRAMEWORK DIRECTIVES (v3 aur v4 dono setup ko automatically compile karega)
+   ========================================================================== */
+@import "tailwindcss" layer(base);
+@import url('https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,600;0,700;1,400&family=Plus+Jakarta+Sans:wght@200;300;400;500;600;700&display=swap');
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* ==========================================================================
+   2. CORE SYSTEM ROOT SETTINGS (Luxury Dark Theme Parameters)
+   ========================================================================== */
+:root {
+  background-color: #080f16 !important;
+  scroll-behavior: smooth;
+  color-scheme: dark;
+}
+
+body {
+  margin: 0;
+  padding: 0;
+  background-color: #080f16 !important;
+  color: #e2e8f0 !important;
+  font-family: 'Plus Jakarta Sans', sans-serif;
+  -webkit-font-smoothing: antialiased;
+  overflow-x: hidden;
+}
+
+/* ==========================================================================
+   3. BACKUP GRID INJECTION (Agar system framework bypass kare toh backup engine)
+   ========================================================================== */
+@media (min-width: 768px) {
+  .md\:grid-cols-3 {
+    grid-template-columns: repeat(3, minmax(0, 1fr)) !important;
+  }
+}
+
+.grid {
+  display: grid !important;
+}
+
+.flex {
+  display: flex !important;
+}
+
+/* ==========================================================================
+   4. ULTRA-LUXURY SMOOTH SCROLLBAR
+   ========================================================================== */
+::-webkit-scrollbar {
+  width: 6px;
+}
+::-webkit-scrollbar-track {
+  background: #080f16;
+}
+::-webkit-scrollbar-thumb {
+  background: rgba(201, 160, 84, 0.3);
+  border-radius: 3px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: #c9a054;
+}
